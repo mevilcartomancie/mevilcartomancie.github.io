@@ -9,6 +9,8 @@ title: Rendez-vous & Achats
 
 Possibilité d'acheter une fourre magique cousue main pour 11.- CHF supplémentaires
 
+ou d'ajouter un combo avec une heure d'atelier de cartomancie (en visionconférence ou sur Lausanne) pour un total de 133.- CHF (jeu complet, fourre et 1h d'atelier). 
+
 **Bon cadeau pour un tirage – dès 70.- Chf**
 
 Offrez un grand tirage à vos proches ! Enveloppe sur mesure avec carte pour glisser un message.
