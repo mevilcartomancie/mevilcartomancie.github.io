@@ -5,9 +5,9 @@ title: Rendez-vous & Achats
 
 *Merci de passer commande par [courriel](/contact) ou via [Instagram](https://www.instagram.com/melimmensamour) <3*
 
-**Nouveau tarot de Mevil, 78 cartes + livret – 111.- CHF + frais d'envoi **
+**Nouveau tarot de Mevil, 78 cartes + livret – 99.- CHF + frais d'envoi **
 
-Possibilité d'acheter une fourre magique cousue main pour 29.- CHF supplémentaires
+Possibilité d'acheter une fourre magique cousue main pour 11.- CHF supplémentaires
 
 **Bon cadeau pour un tirage – dès 70.- Chf**
 
